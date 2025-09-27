@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神秘宝藏探险</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <div class="container">
+        <h1>🏴‍☠️ 神秘宝藏探险</h1>
+        
+        <div class="game-area">
+            <div class="map-container">
+                <div class="adventurer">🧙‍♂️</div>
+            </div>
+            
+            <div class="progress-container">
+                <h3>探险进度</h3>
+                <div class="progress-bar">
+                    <div class="progress" id="progress"></div>
+                </div>
+                <div class="keys-container" id="keysContainer">
+                    <div class="key" id="key1">1</div>
+                    <div class="key" id="key2">2</div>
+                    <div class="key" id="key3">3</div>
+                </div>
+            </div>
+            
+            <div class="log-container" id="log"></div>
+            
+            <div class="treasure-result" id="result"></div>
+            
+            <div class="controls">
+                <button onclick="startAdventure()" id="startBtn">开始探险</button>
+                <button onclick="resetAdventure()" id="resetBtn">重新开始</button>
+            </div>
+        </div>
+    </div>
+
+     <script src="treasure.js"></script>
+    
+</body>
+</html>
